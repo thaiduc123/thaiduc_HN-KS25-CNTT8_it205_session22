@@ -1,0 +1,12 @@
+1. Conditional Breakpoint:
+trước khi chạy qua if distance >= 20: base_rate = 30000
+sau khi chạy qua if distance >= 20: base_rate = 10000
+
+2. Debug luồng logging
+logger.info không hiển thị ra màn hình vì: logging.basicConfig(level=logging.WARNING) chỉ log từ mức warning
+muốn thấy log INFO, cần sửa logging.basicConfig(level=logging.INFO)
+
+3. Báo cáo lỗi
+base_rate = 10000
+thay vì cộng thêm, lập trình viên lại gán giá trị, làm mất phí
+variables panel có base_rate 30000 thành 10000
